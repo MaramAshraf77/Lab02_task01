@@ -16,7 +16,13 @@ def list_tasks():
         print(f"{i}. {t['title']} - {status}")
     print()
 
-
+def remove_task(index):
+    """Remove a task by its number"""
+    try:
+        removed = tasks.pop(index - 1)
+        print(f'🗑️ Task removed: "{removed["title"]}"')
+    except IndexError:
+        print("⚠️ Invalid task number!")
 
 
 
